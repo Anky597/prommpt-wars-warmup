@@ -1,0 +1,9 @@
+{
+  "name": "Aegis Rapid Response",
+  "description": "AI-powered emergency reporting and safe routing engine that translates chaotic reports into actionable hazard data.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
